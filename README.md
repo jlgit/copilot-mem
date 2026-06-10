@@ -39,7 +39,7 @@ Typical savings:
 ## Directory Structure
 
 ```text
-copilot-token-minimizer/
+copilot-mem/
 ├── SKILL.md
 ├── README.md
 ├── references/
@@ -74,15 +74,15 @@ From the repository root:
 
 ```sh
 mkdir -p .github/skills
-cp -R /path/to/copilot-token-minimizer .github/skills/
+cp -R /path/to/copilot-mem .github/skills/
 ```
 
 Alternative project-skill locations supported by Copilot CLI:
 
 ```text
-.github/skills/copilot-token-minimizer
-.claude/skills/copilot-token-minimizer
-.agents/skills/copilot-token-minimizer
+.github/skills/copilot-mem
+.claude/skills/copilot-mem
+.agents/skills/copilot-mem
 ```
 
 Start Copilot CLI from the repo:
@@ -100,7 +100,7 @@ If Copilot CLI is already running:
 Check that Copilot sees the skill:
 
 ```text
-/skills info copilot-token-minimizer
+/skills info copilot-mem
 ```
 
 ## Install for All Repositories
@@ -109,13 +109,13 @@ Use a personal skill when you want this behavior available across projects.
 
 ```sh
 mkdir -p ~/.copilot/skills
-cp -R /path/to/copilot-token-minimizer ~/.copilot/skills/
+cp -R /path/to/copilot-mem ~/.copilot/skills/
 ```
 
 Alternative personal-skill location supported by Copilot CLI:
 
 ```text
-~/.agents/skills/copilot-token-minimizer
+~/.agents/skills/copilot-mem
 ```
 
 Then restart Copilot CLI or run:
@@ -127,7 +127,7 @@ Then restart Copilot CLI or run:
 Verify:
 
 ```text
-/skills info copilot-token-minimizer
+/skills info copilot-mem
 ```
 
 ## Using the Skill
@@ -137,7 +137,7 @@ Copilot should auto-select the skill when your task mentions C#, Blazor, Razor, 
 To force it explicitly:
 
 ```text
-Use the /copilot-token-minimizer skill to update the auth query without rereading the whole repo.
+Use the /copilot-mem skill to update the auth query without rereading the whole repo.
 ```
 
 For a new repo or a repo without a map, Copilot should run:
