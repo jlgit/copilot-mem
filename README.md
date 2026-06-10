@@ -1,6 +1,6 @@
-# Copilot Token Minimizer
+# Copilot Mem
 
-`copilot-token-minimizer` is an agent skill for GitHub Copilot CLI focused on reducing token usage while working on C#, Blazor, Razor, ASP.NET, EF Core, and SQL projects.
+`copilot-mem` is an agent skill for GitHub Copilot CLI focused on reducing token usage while working on C#, Blazor, Razor, ASP.NET, EF Core, and SQL projects.
 
 The skill is designed for projects where Copilot would normally waste tokens by repeatedly reading large files, rescanning the same type signatures, reopening SQL schema files, and writing verbose replies.
 
